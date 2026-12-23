@@ -1,11 +1,26 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "joanniemichel93-stack.github",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "joanniemichel93-stack.github",
-  "start_url": "/",
-  "theme_color": "#06080C"
+"name": "IRONRANK",
+"short_name": "IronRank",
+"description": "Offline Hypertrophy & Strength OS",
+"id": "https://joanniemichel93-stack.github.io/IronRank/",
+"start_url": "https://joanniemichel93-stack.github.io/IronRank/",
+"scope": "https://joanniemichel93-stack.github.io/IronRank/",
+"display": "standalone",
+"orientation": "portrait",
+"background_color": "#06080C",
+"theme_color": "#06080C",
+"icons": [
+{
+"src": "icon-192.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any"
+},
+{
+"src": "icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
+}
+]
 }
